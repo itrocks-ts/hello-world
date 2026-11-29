@@ -28,6 +28,8 @@ npm start
 When starting, the server prints its listening address.
 Open `http://localhost:3000` to see “Hello World!”.
 
+During development, use `npm run dev` to rebuild and restart the app when a source file in `app/` changes.
+
 ## Build a business application with an AI coding agent
 
 After `npm install`, open this project in your coding agent and describe the features you need.

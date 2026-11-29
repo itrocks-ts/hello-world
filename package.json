@@ -9,10 +9,12 @@
     "@itrocks/framework": "latest"
   },
   "devDependencies": {
-    "@itrocks/handbook": "latest"
+    "@itrocks/handbook": "latest",
+    "nodemon": "^3.1.14"
   },
   "scripts": {
     "build": "tsc",
+    "dev": "nodemon --watch app --ext ts,html,scss --ignore '**/*.d.ts' --signal SIGINT --exec \"npm run build && npm start\"",
     "start": "node app/main"
   },
   "version": "0.3.0"
