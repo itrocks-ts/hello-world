@@ -1,0 +1,9 @@
+dataSource:
+  database: address_book
+  engine: '@itrocks/mysql'
+  host: db
+  password: address-book-demo
+  user: address_book
+
+server:
+  host: 0.0.0.0

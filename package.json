@@ -6,14 +6,24 @@
   "description": "A minimal Hello World application built with the it.rocks framework",
   "name": "hello-world",
   "dependencies": {
-    "@itrocks/framework": "latest"
+    "@itrocks/action-pack": "latest",
+    "@itrocks/business-pack": "latest",
+    "@itrocks/confirm": "latest",
+    "@itrocks/crud-pack": "latest",
+    "@itrocks/form-controls": "latest",
+    "@itrocks/framework": "latest",
+    "@itrocks/home": "latest",
+    "@itrocks/mysql": "latest",
+    "@itrocks/mysql-maintainer": "latest",
+    "@itrocks/request-response": "latest"
   },
   "devDependencies": {
     "@itrocks/handbook": "latest",
-    "nodemon": "^3.1.14"
+    "nodemon": "^3.1.14",
+    "sass": "^1.95"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsc && sass --no-source-map app:app",
     "dev": "nodemon --watch app --ext ts,html,scss --ignore '**/*.d.ts' --signal SIGINT --exec \"npm run build && npm start\"",
     "start": "node app/main"
   },

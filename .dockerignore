@@ -1,0 +1,13 @@
+*
+!Dockerfile
+!package.json
+!tsconfig.json
+!config.yaml
+!app/
+!app/**
+app/**/*.css
+app/**/*.d.ts
+app/**/*.js
+app/**/*.map
+!docker/
+!docker/local.yaml

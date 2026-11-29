@@ -1,5 +1,14 @@
 access:
   free: '*'
 
+container:
+  styleSheets:
+    - /app/menu/menu.css
+
+menu:
+  Address book:
+    /contact: Contacts
+
 routes:
-  /: /app/main
+  /contact: /app/contact
+  /contact/deduplicate: /app/contact/deduplicate
