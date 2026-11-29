@@ -2,8 +2,9 @@
 
 A minimal Hello World application built with the [it.rocks](https://it.rocks) framework.
 
-This repository is a step-by-step tutorial to create your first `it.rocks` application,  
-understand what each file is for, and run it locally in your browser.
+The tutorial below uses the `main` branch to show how to create and run your first it.rocks application.
+To try the finished address book on the `example` branch, see
+[Run the complete example](docs/ai-examples.md#run-the-complete-example).
 
 ## Prerequisites
 
@@ -15,7 +16,7 @@ understand what each file is for, and run it locally in your browser.
 
 ```bash
 # download:
-git clone https://github.com/itrocks-ts/hello-world
+git clone --branch main https://github.com/itrocks-ts/hello-world
 cd hello-world
 # install dependencies:
 npm install

@@ -5,16 +5,40 @@ The runnable address book is on the [`example` branch](https://github.com/itrock
 
 ## Run the complete example
 
-With Docker and Docker Compose installed, clone the `example` branch into its own folder and start the application.
+Clone the `example` branch into its own folder.
 
 ```bash
 git clone --branch example --single-branch https://github.com/itrocks-ts/hello-world.git hello-world-example
 cd hello-world-example
+```
+
+### Run in containers
+
+With [Docker](https://docs.docker.com/learn/paths/get-started-with-docker-containers/) and
+[Docker Compose](https://docs.docker.com/compose/) installed, run the following command.
+
+```bash
 docker compose up --build
 ```
 
-Open <http://localhost:3000> and choose **Contacts** from the **Address book** menu. To try the merge, follow the
-[deduplication walkthrough](manual/deduplication-icon.md#try-it) from step 2. Press Ctrl+C to stop the example.
+Compose starts the application and MySQL and stores the contacts in a named volume.
+The files `.dockerignore`, `Dockerfile`, `compose.yaml` and `docker/local.yaml` are only used for this setup.
+You can omit them when running the application in other environments.
+
+### Run with Node.js and MySQL
+
+Set up MySQL and `local.yaml` using the [database setup guide](manual/address-book-database.md), then run:
+
+```bash
+npm install
+npm run dev
+```
+
+### Try the address book
+
+Open <http://localhost:3000> and choose **Address book** → **Contacts**.
+To try a merge, follow the [deduplication walkthrough](manual/deduplication-icon.md#try-it) from step 2.
+Press Ctrl+C to stop the application.
 
 ## Ask an AI coding agent
 
