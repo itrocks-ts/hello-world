@@ -4,9 +4,9 @@
 It has not yet been fully reviewed by a human. If anything seems unclear or incomplete,
 please feel free to contact the author of this package.*
 
-From the project root, run `mkdir -p app/example`. Create the two TypeScript files below in that directory.
+Create the two TypeScript files below in `app/`, next to `main.ts`.
 
-## Completed `app/example/contact.ts`
+## Completed `app/contact.ts`
 
 ```ts
 import { Representative } from '@itrocks/class-view'
@@ -29,7 +29,7 @@ export class Contact
 }
 ```
 
-## Completed `app/example/phone-number.ts`
+## Completed `app/phone-number.ts`
 
 ```ts
 import { Representative } from '@itrocks/class-view'

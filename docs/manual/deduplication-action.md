@@ -4,9 +4,9 @@
 It has not yet been fully reviewed by a human. If anything seems unclear or incomplete,
 please feel free to contact the author of this package.*
 
-Run `mkdir -p app/example/contact` from the project root and create `deduplicate.ts` in that directory.
+Run `mkdir -p app/contact` from the project root and create `deduplicate.ts` in that directory.
 
-## Completed `app/example/contact/deduplicate.ts`
+## Completed `app/contact/deduplicate.ts`
 
 ```ts
 import { Action }       from '@itrocks/action'

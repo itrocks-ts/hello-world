@@ -4,10 +4,10 @@
 It has not yet been fully reviewed by a human. If anything seems unclear or incomplete,
 please feel free to contact the author of this package.*
 
-Save the SVG and SCSS files next to `deduplicate.ts` under `app/example/contact/`. Then add the `css` option
-to the `ActionFlow` decorator in `app/example/contact.ts`.
+Save the SVG and SCSS files next to `deduplicate.ts` under `app/contact/`. Then add the `css` option
+to the `ActionFlow` decorator in `app/contact.ts`.
 
-## Completed `app/example/contact/deduplicate.svg`
+## Completed `app/contact/deduplicate.svg`
 
 ```svg
 <svg fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -19,7 +19,7 @@ to the `ActionFlow` decorator in `app/example/contact.ts`.
 The `viewBox` sets the 24-by-24 drawing area. The stroke draws two paths converging into one arrow.
 The transparent fill and rounded ends match the menu icon.
 
-## Completed `app/example/contact/deduplicate.scss`
+## Completed `app/contact/deduplicate.scss`
 
 ```scss
 ul.actions > li.deduplicate {
@@ -30,7 +30,7 @@ ul.actions > li.deduplicate {
 The action bar uses `deduplicate` as the class on the action's list item. The selector applies the SVG to
 that item. Its URL is relative to `deduplicate.css`, which Sass writes beside the SCSS source.
 
-## Completed `app/example/contact.ts`
+## Completed `app/contact.ts`
 
 ```ts
 import { ActionFlow }     from '@itrocks/action'
@@ -39,7 +39,7 @@ import { Component }      from '@itrocks/composition'
 import { Store }          from '@itrocks/store'
 import { PhoneNumber }    from './phone-number'
 
-@ActionFlow('output', 'deduplicate', { css: '/app/example/contact/deduplicate.css', target: '#modal' })
+@ActionFlow('output', 'deduplicate', { css: '/app/contact/deduplicate.css', target: '#modal' })
 @Representative('name')
 @Store()
 export class Contact

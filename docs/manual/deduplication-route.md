@@ -4,10 +4,10 @@
 It has not yet been fully reviewed by a human. If anything seems unclear or incomplete,
 please feel free to contact the author of this package.*
 
-In `app/example/contact.ts`, import `ActionFlow` and add it above the existing class decorators.
+In `app/contact.ts`, import `ActionFlow` and add it above the existing class decorators.
 In the root `config.yaml`, add `/contact/deduplicate` under `routes`.
 
-## Completed `app/example/contact.ts`
+## Completed `app/contact.ts`
 
 ```ts
 import { ActionFlow }     from '@itrocks/action'
@@ -43,18 +43,18 @@ access:
 
 container:
   styleSheets:
-    - /app/example/menu/menu.css
+    - /app/menu/menu.css
 
 menu:
   Address book:
     /contact: Contacts
 
 routes:
-  /contact: /app/example/contact
-  /contact/deduplicate: /app/example/contact/deduplicate
+  /contact: /app/contact
+  /contact/deduplicate: /app/contact/deduplicate
 ```
 
-The new route points to `app/example/contact/deduplicate.ts`, which you will create in the next step.
+The new route points to `app/contact/deduplicate.ts`, which you will create in the next step.
 The action operates on the contact selected from its details screen. Finish the action before trying the button.
 
 [Back to the steps](../ai-examples.md#add-deduplication)

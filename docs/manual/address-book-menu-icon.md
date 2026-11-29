@@ -4,10 +4,10 @@
 It has not yet been fully reviewed by a human. If anything seems unclear or incomplete,
 please feel free to contact the author of this package.*
 
-Run `mkdir -p app/example/menu` from the project root. Save these two files in that directory, then add the
+Run `mkdir -p app/menu` from the project root. Save these two files in that directory, then add the
 `container` section to the root `config.yaml`.
 
-## Completed `app/example/menu/address-book.svg`
+## Completed `app/menu/address-book.svg`
 
 ```svg
 <svg fill="none" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -19,7 +19,7 @@ Run `mkdir -p app/example/menu` from the project root. Save these two files in t
 The `viewBox` defines the 24-by-24 drawing area. The `path` draws the notebook outline and its marks.
 `fill="none"` keeps the interior transparent. The stroke settings give the lines their colour, width and rounded ends.
 
-## Completed `app/example/menu/menu.scss`
+## Completed `app/menu/menu.scss`
 
 ```scss
 body > .app.menu > ul > li.address-book > h3 {
@@ -39,14 +39,14 @@ access:
 
 container:
   styleSheets:
-    - /app/example/menu/menu.css
+    - /app/menu/menu.css
 
 menu:
   Address book:
     /contact: Contacts
 
 routes:
-  /contact: /app/example/contact
+  /contact: /app/contact
 ```
 
 `container.styleSheets` tells the standard application shell to load the generated `menu.css`.

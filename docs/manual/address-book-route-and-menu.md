@@ -18,14 +18,14 @@ menu:
     /contact: Contacts
 
 routes:
-  /contact: /app/example/contact
+  /contact: /app/contact
 ```
 
 - `access.free: '*'` lets guests use all routes in this local tutorial and allows the standard container to show
   them the menu.
 - `menu` adds an **Address book** heading with a **Contacts** link to `/contact`.
 - `routes` points `/contact` at the module that exports `Contact`. The path refers to
-  `app/example/contact.ts` without its extension. With the CRUD pack installed, the framework resolves the standard
+  `app/contact.ts` without its extension. With the CRUD pack installed, the framework resolves the standard
   list, details, create, edit, save and delete actions from the model route.
 - The root route `/` now comes from `@itrocks/home`. The application still starts through `app/main.ts` as
   configured by the `start` script.
