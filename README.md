@@ -28,13 +28,30 @@ npm start
 When starting, the server prints its listening address.
 Open `http://localhost:3000` to see “Hello World!”.
 
+## Build a business application with an AI coding agent
+
+After `npm install`, open this project in your coding agent and describe the features you need.
+The [AGENTS.md](AGENTS.md) file points the agent to the it.rocks handbook so it can follow the framework's conventions
+and reuse its modules as it builds your application.
+
+it.rocks provides search and the standard create, read, update and delete actions for stored business objects.
+In your prompt, describe the objects or behaviour specific to your application.
+
+> Build a simple address book. Each contact has a name, a postal address and any number of phone numbers.
+> Make the address book accessible from the menu.
+
+The agent adds the dependencies, writes two short TypeScript models, and configures the route and menu entry.
+See the [address book and deduplication examples](docs/ai-examples.md) for the prompts, manual steps and screenshots.
+You can run the complete address book from the [`example` branch](https://github.com/itrocks-ts/hello-world/tree/example).
+
 ## Project layout
 
 ```
 .
 ├─ app/
-│  └─ main.ts         # App code: framework bootstrap + your first user action
+│  └─ main.ts         # Framework bootstrap and Hello World action
 ├─ config.yaml        # Access rules and routing
+├─ docs/              # Address book and deduplication tutorials
 ├─ node_modules/      # Installed dependencies (generated)
 ├─ package.json       # Metadata, scripts, dependencies
 ├─ README.md          # This tutorial
@@ -89,27 +106,10 @@ The suffix `:functionName` selects a specific [Action class](https://github.com/
 
 ### 3) `package.json` — scripts and dependencies
 
-```json
-{
-  "dependencies": {
-    "@itrocks/framework": "latest"
-  },
-  "devDependencies": {
-    "typescript": "5.9"
-  },
-  "name": "hello-world",
-  "scripts": {
-    "build": "tsc",
-    "start": "node app/main"
-  }
-}
-```
-
-- `dependencies` brings in `@itrocks/framework`.
-- `devDependencies` includes `typescript` for compilation.
-- Scripts:
-  - `npm run build` compiles TypeScript to JavaScript.
-  - `npm start` runs the compiled entry point (`app/main.js`).
+- `@itrocks/framework` runs the application.
+- `npm run build` compiles TypeScript to JavaScript.
+- `npm start` runs the compiled entry point (`app/main.js`).
+- `@itrocks/handbook` provides development guides. [AGENTS.md](AGENTS.md) points coding agents to the application guide.
 
 ### 4) `tsconfig.json` — TypeScript configuration
 
@@ -141,7 +141,7 @@ You do not need to modify it manually.
      /hello: /app/main:hello
    ```
 
-3. Rebuild an restart the app:
+3. Rebuild and restart the app:
    ```bash
    npm run build
    npm start
