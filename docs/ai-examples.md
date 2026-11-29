@@ -1,44 +1,6 @@
 # Address book examples
 
 The two examples below show the same features as AI prompts and as changes you can make by hand.
-The runnable address book is on the [`example` branch](https://github.com/itrocks-ts/hello-world/tree/example).
-
-## Run the complete example
-
-Clone the `example` branch into its own folder.
-
-```bash
-git clone --branch example --single-branch https://github.com/itrocks-ts/hello-world.git hello-world-example
-cd hello-world-example
-```
-
-### Run in containers
-
-With [Docker](https://docs.docker.com/learn/paths/get-started-with-docker-containers/) and
-[Docker Compose](https://docs.docker.com/compose/) installed, run the following command.
-
-```bash
-docker compose up --build
-```
-
-Compose starts the application and MySQL and stores the contacts in a named volume.
-The files `.dockerignore`, `Dockerfile`, `compose.yaml` and `docker/local.yaml` are only used for this setup.
-You can omit them when running the application in other environments.
-
-### Run with Node.js and MySQL
-
-Set up MySQL and `local.yaml` using the [database setup guide](manual/address-book-database.md), then run:
-
-```bash
-npm install
-npm run dev
-```
-
-### Try the address book
-
-Open <http://localhost:3000> and choose **Address book** → **Contacts**.
-To try a merge, follow the [deduplication walkthrough](manual/deduplication-icon.md#try-it) from step 2.
-Press Ctrl+C to stop the application.
 
 ## Ask an AI coding agent
 
@@ -100,3 +62,40 @@ each distinct phone number when the user confirms.
 2. [Register the action and its route](manual/deduplication-route.md).
 3. [Implement the preview and merge](manual/deduplication-action.md).
 4. [Add the action icon and try the merge](manual/deduplication-icon.md).
+
+## Run the complete example
+
+Clone the [`example` branch](https://github.com/itrocks-ts/hello-world/tree/example) into its own folder.
+
+```bash
+git clone --branch example --single-branch https://github.com/itrocks-ts/hello-world.git hello-world-example
+cd hello-world-example
+```
+
+### Run in containers
+
+With [Docker](https://docs.docker.com/learn/paths/get-started-with-docker-containers/) and
+[Docker Compose](https://docs.docker.com/compose/) installed, run the following command.
+
+```bash
+docker compose up --build
+```
+
+Compose starts the application and MySQL and stores the contacts in a named volume.
+The files `.dockerignore`, `Dockerfile`, `compose.yaml` and `docker/local.yaml` are only used for this setup.
+You can omit them when running the application in other environments.
+
+### Run with Node.js and MySQL
+
+Set up MySQL and `local.yaml` using the [database setup guide](manual/address-book-database.md), then run:
+
+```bash
+npm install
+npm run dev
+```
+
+### Try the address book
+
+Open <http://localhost:3000> and choose **Address book** → **Contacts**.
+To try a merge, follow the [deduplication walkthrough](manual/deduplication-icon.md#try-it) from step 2.
+Press Ctrl+C to stop the application.
